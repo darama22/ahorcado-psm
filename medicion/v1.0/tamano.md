@@ -1,6 +1,6 @@
 # Tamaño de la v1.0
 
-Medido sobre `src/main/java` en el commit f8cf61d (último de la v1.0, el que se etiqueta como v1.0).
+Medido sobre `src/main/java` en la etiqueta v1.0 (commit 6577778; el código es el mismo que en f8cf61d, el último commit de código de la v1.0).
 
 ## LOC (cloc 2.12)
 
