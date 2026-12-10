@@ -1,9 +1,31 @@
 package ahorcado;
 
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) throws Exception {
         Palabras palabras = new Palabras();
         Partida partida = new Partida(palabras.elegirAleatoria());
+        Scanner sc = new Scanner(System.in);
+
+        while (!partida.palabraCompleta()) {
+            System.out.println();
+            System.out.println("Palabra: " + partida.getPalabraConGuiones());
+            System.out.println("Fallos: " + partida.getFallos());
+            System.out.print("Introduce una letra: ");
+            String entrada = sc.nextLine().trim().toLowerCase();
+
+            if (entrada.length() != 1 || !Character.isLetter(entrada.charAt(0))) {
+                System.out.println("Error: introduce solo una letra.");
+                continue;
+            }
+
+            if (partida.probarLetra(entrada.charAt(0))) {
+                System.out.println("¡Bien! La letra está en la palabra.");
+            } else {
+                System.out.println("La letra no está.");
+            }
+        }
         System.out.println("Palabra: " + partida.getPalabraConGuiones());
     }
 }
