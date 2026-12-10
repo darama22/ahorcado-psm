@@ -8,10 +8,11 @@ public class Main {
         Partida partida = new Partida(palabras.elegirAleatoria());
         Scanner sc = new Scanner(System.in);
 
-        while (!partida.palabraCompleta()) {
+        while (!partida.palabraCompleta() && partida.getFallos() < Partida.MAX_FALLOS) {
             System.out.println();
             System.out.println("Palabra: " + partida.getPalabraConGuiones());
-            System.out.println("Fallos: " + partida.getFallos());
+            System.out.println(Dibujo.getDibujo(partida.getFallos()));
+            System.out.println("Intentos restantes: " + partida.getIntentosRestantes());
             System.out.print("Introduce una letra: ");
             String entrada = sc.nextLine().trim().toLowerCase();
 

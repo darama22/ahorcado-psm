@@ -8,6 +8,8 @@ public class Partida {
 
     private int fallos = 0;
 
+    public static final int MAX_FALLOS = 6;
+
     public Partida(String palabra) {
         this.palabra = palabra;
     }
@@ -36,4 +38,9 @@ public class Partida {
     public boolean palabraCompleta() {
         return !getPalabraConGuiones().contains("_");
     }
+
+    public int getIntentosRestantes() {
+        return MAX_FALLOS - fallos;
+    }
+
 }
