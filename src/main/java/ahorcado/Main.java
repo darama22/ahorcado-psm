@@ -8,7 +8,7 @@ public class Main {
         Partida partida = new Partida(palabras.elegirAleatoria());
         Scanner sc = new Scanner(System.in);
 
-        while (!partida.palabraCompleta() && partida.getFallos() < Partida.MAX_FALLOS) {
+        while (!partida.haGanado() && !partida.haPerdido()) {
             System.out.println();
             System.out.println("Palabra: " + partida.getPalabraConGuiones());
             System.out.println(Dibujo.getDibujo(partida.getFallos()));
@@ -27,6 +27,12 @@ public class Main {
                 System.out.println("La letra no está.");
             }
         }
-        System.out.println("Palabra: " + partida.getPalabraConGuiones());
+        System.out.println();
+        System.out.println(Dibujo.getDibujo(partida.getFallos()));
+        if (partida.haGanado()) {
+            System.out.println("¡Has ganado! La palabra era: " + partida.getPalabra());
+        } else {
+            System.out.println("Has perdido. La palabra era: " + partida.getPalabra());
+        }
     }
 }

@@ -43,4 +43,15 @@ public class Partida {
         return MAX_FALLOS - fallos;
     }
 
+    public boolean haGanado() {
+        return palabraCompleta();
+    }
+
+    public boolean haPerdido() {
+        return fallos >= MAX_FALLOS;
+    }
+
+    public String getPalabra() {
+        return palabra;
+    }
 }
