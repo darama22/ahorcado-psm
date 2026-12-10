@@ -39,12 +39,12 @@ El bucle de la partida:
 ## Entrada del jugador
 - Da igual mayúscula o minúscula: la entrada se pasa a minúscula antes de probarla.
 - Si mete un número, un símbolo o más de una letra, se muestra un error ("Introduce solo una letra") y se vuelve a pedir. No cuenta como fallo.
-- En la v1.0 repetir una letra ya dicha sí cuenta como intento normal. Que no gaste intento es un requisito de la v1.1 (#8).
+- En la v1.0 repetir una letra ya dicha sí cuenta como intento normal. Que no gaste intento es un requisito de la v1.1 (#18).
 
 ## Relación con las issues
 | Issue | Dónde |
 | --- | --- |
-| #2 Palabra con guiones | `Palabras`, `Partida.getPalabraConGuiones()` |
-| #3 Introducir letras | `Main` (entrada) y `Partida.probarLetra()` |
-| #4 Fallos y dibujo | `Partida.getFallos()`, `Dibujo` |
-| #5 Victoria o derrota | `Partida.haGanado()`, `haPerdido()`, final del bucle en `Main` |
+| #12 Palabra con guiones | `Palabras`, `Partida.getPalabraConGuiones()` |
+| #13 Introducir letras | `Main` (entrada) y `Partida.probarLetra()` |
+| #14 Fallos y dibujo | `Partida.getFallos()`, `Dibujo` |
+| #15 Victoria o derrota | `Partida.haGanado()`, `haPerdido()`, final del bucle en `Main` |
