@@ -1,0 +1,12 @@
+github.com/AlDanial/cloc v 2.12  T=0.03 s (193.1 files/s, 9538.8 lines/s)
+---------------------------------------------------------------------------------------
+File                                                blank        comment           code
+---------------------------------------------------------------------------------------
+src/main/java/ahorcado/Main.java                       11              1             80
+src/main/java/ahorcado/Partida.java                    14              0             49
+src/main/java/ahorcado/Torneo.java                     12              1             39
+src/main/java/ahorcado/Palabras.java                    4              0             19
+src/main/java/ahorcado/Dibujo.java                      2              0             15
+---------------------------------------------------------------------------------------
+SUM:                                                   43              2            202
+---------------------------------------------------------------------------------------
