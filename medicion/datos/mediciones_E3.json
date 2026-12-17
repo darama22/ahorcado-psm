@@ -1,0 +1,314 @@
+{
+  "schema_version": "PSM-CMEPPS-2026-E3",
+  "project_metadata": {
+    "student_id": "Daniel Ramírez Atienza",
+    "repository_url": "https://github.com/darama22/ahorcado-psm",
+    "loc_counting_criterion": "cloc 2.12 sobre src/main/java en el tag de cada release; se cuentan solo líneas de código (sin blancos ni comentarios); las pruebas de src/test no se cuentan. Mismo criterio en v1.0 y v1.1."
+  },
+  "metric_mapping_from_e1": [
+    {
+      "e1_original_name": "Esfuerzo estimado (min)",
+      "canonical_metric_id": "PLAN_EFFORT_ESTIMATED",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Esfuerzo real y minutos por fase",
+      "canonical_metric_id": "PLAN_EFFORT_ACTUAL",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Esfuerzo real y minutos por fase",
+      "canonical_metric_id": "RES_EFFORT_BY_PHASE",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Error de estimación (%) con signo",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_SIGNED",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Error de estimación (%) en valor absoluto",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_ABS",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Defectos por fase de introducción",
+      "canonical_metric_id": "QUAL_DEFECTS_INJECTED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Defectos por fase de eliminación",
+      "canonical_metric_id": "QUAL_DEFECTS_REMOVED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Esfuerzo de corrección (suma de los tiempos de corrección)",
+      "canonical_metric_id": "RES_DEFECT_FIX_EFFORT",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Defectos de regresión",
+      "canonical_metric_id": "QUAL_REGRESSION_DEFECTS",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "LOC de cada versión",
+      "canonical_metric_id": "SIZE_LOC_TOTAL",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "LOC añadidas o modificadas",
+      "canonical_metric_id": "SIZE_LOC_DELTA",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "Número de clases",
+      "canonical_metric_id": "SIZE_CLASSES_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Número de métodos",
+      "canonical_metric_id": "SIZE_METHODS_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "WMC (opc.)",
+      "canonical_metric_id": "SIZE_WMC_TOTAL",
+      "unit": "complexity"
+    },
+    {
+      "e1_original_name": "LOC por hora",
+      "canonical_metric_id": "PERF_PRODUCTIVITY_LOC_H",
+      "unit": "loc_per_hour"
+    },
+    {
+      "e1_original_name": "Unidades comprometidas",
+      "canonical_metric_id": "PLAN_ISSUES_COMMITTED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Unidades completadas",
+      "canonical_metric_id": "PLAN_ISSUES_COMPLETED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Cycle time (h) (mediana de las unidades)",
+      "canonical_metric_id": "PLAN_UNIT_CYCLE_TIME",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "Releases y commits relevantes",
+      "canonical_metric_id": "TECH_RELEASE_INFO",
+      "unit": "metadata"
+    },
+    {
+      "e1_original_name": "Tiempo de commit a release (h) (mediana)",
+      "canonical_metric_id": "TECH_LEAD_TIME_DELIVERY",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "LOC estimadas",
+      "canonical_metric_id": "SIZE_LOC_ESTIMATED",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "Error al estimar el tamaño (%)",
+      "canonical_metric_id": "SIZE_ESTIMATION_ERROR_SIGNED",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Reparto por fases (%)",
+      "canonical_metric_id": "RES_EFFORT_PHASE_SHARE",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Esfuerzo de corrección (porcentaje sobre el esfuerzo real)",
+      "canonical_metric_id": "RES_DEFECT_FIX_EFFORT_PCT",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Defectos eliminados antes de pruebas (%)",
+      "canonical_metric_id": "QUAL_DEFECTS_REMOVED_BEFORE_TEST_PCT",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Densidad de defectos",
+      "canonical_metric_id": "QUAL_DEFECT_DENSITY",
+      "unit": "defects_per_kloc"
+    },
+    {
+      "e1_original_name": "Tiempo de resolución",
+      "canonical_metric_id": "QUAL_BUG_RESOLUTION_TIME",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "Cumplimiento (%)",
+      "canonical_metric_id": "PLAN_COMMITMENT_COMPLIANCE",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Inicio y fin de cada unidad (cycle time por issue)",
+      "canonical_metric_id": "PLAN_UNIT_CYCLE_TIME_BY_ISSUE",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "Crecimiento (%)",
+      "canonical_metric_id": "SIZE_GROWTH",
+      "unit": "percentage"
+    }
+  ],
+  "increments": {
+    "v1.0": {
+      "release_tag": "v1.0",
+      "release_url": "https://github.com/darama22/ahorcado-psm/releases/tag/v1.0",
+      "release_date": "2026-12-10T16:15:57Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 235,
+        "PLAN_EFFORT_ACTUAL": 109,
+        "PLAN_ISSUES_COMMITTED": 4,
+        "PLAN_ISSUES_COMPLETED": 4,
+        "PLAN_UNIT_CYCLE_TIME": 0.243,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 10,
+          "design": 19,
+          "code": 51,
+          "compile": 0,
+          "test": 20,
+          "postmortem": 9
+        },
+        "RES_DEFECT_FIX_EFFORT": 0,
+        "SIZE_LOC_TOTAL": 111,
+        "SIZE_LOC_DELTA": 111,
+        "SIZE_CLASSES_COUNT": 4,
+        "SIZE_METHODS_COUNT": 13,
+        "SIZE_WMC_TOTAL": null,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_REGRESSION_DEFECTS": null,
+        "PERF_PRODUCTIVITY_LOC_H": 61.1,
+        "PERF_ESTIMATION_ERROR_SIGNED": -53.62,
+        "PERF_ESTIMATION_ERROR_ABS": 53.62,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.0",
+          "date": "2026-12-10T16:15:57Z",
+          "commit": "65777787235e0e38753e46f381581e82aca12c61"
+        },
+        "TECH_LEAD_TIME_DELIVERY": 0.37
+      },
+      "custom_metrics": {
+        "SIZE_LOC_ESTIMATED": 180,
+        "SIZE_ESTIMATION_ERROR_SIGNED": -38.33,
+        "RES_EFFORT_PHASE_SHARE": {
+          "planning": 9.17,
+          "design": 17.43,
+          "code": 46.79,
+          "compile": 0.0,
+          "test": 18.35,
+          "postmortem": 8.26
+        },
+        "RES_DEFECT_FIX_EFFORT_PCT": 0.0,
+        "QUAL_DEFECTS_REMOVED_BEFORE_TEST_PCT": null,
+        "QUAL_DEFECT_DENSITY": 0.0,
+        "QUAL_BUG_RESOLUTION_TIME": null,
+        "PLAN_COMMITMENT_COMPLIANCE": 100.0,
+        "PLAN_UNIT_CYCLE_TIME_BY_ISSUE": {
+          "#12": 0.344,
+          "#13": 0.209,
+          "#14": 0.277,
+          "#15": 0.164
+        },
+        "SIZE_GROWTH": null
+      }
+    },
+    "v1.1": {
+      "release_tag": "v1.1",
+      "release_url": "https://github.com/darama22/ahorcado-psm/releases/tag/v1.1",
+      "release_date": "2026-12-17T14:31:57Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 95,
+        "PLAN_EFFORT_ACTUAL": 60,
+        "PLAN_ISSUES_COMMITTED": 4,
+        "PLAN_ISSUES_COMPLETED": 4,
+        "PLAN_UNIT_CYCLE_TIME": 0.252,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 4,
+          "design": 11,
+          "code": 23,
+          "compile": 0,
+          "test": 16,
+          "postmortem": 6
+        },
+        "RES_DEFECT_FIX_EFFORT": 2,
+        "SIZE_LOC_TOTAL": 202,
+        "SIZE_LOC_DELTA": 94,
+        "SIZE_CLASSES_COUNT": 5,
+        "SIZE_METHODS_COUNT": 27,
+        "SIZE_WMC_TOTAL": null,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 1,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 1
+        },
+        "QUAL_REGRESSION_DEFECTS": 0,
+        "PERF_PRODUCTIVITY_LOC_H": 94.0,
+        "PERF_ESTIMATION_ERROR_SIGNED": -36.84,
+        "PERF_ESTIMATION_ERROR_ABS": 36.84,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.1",
+          "date": "2026-12-17T14:31:57Z",
+          "commit": "58effb85db3087f13dc3c69ae265c3ccce328d95"
+        },
+        "TECH_LEAD_TIME_DELIVERY": 4.89
+      },
+      "custom_metrics": {
+        "SIZE_LOC_ESTIMATED": 83,
+        "SIZE_ESTIMATION_ERROR_SIGNED": 13.25,
+        "RES_EFFORT_PHASE_SHARE": {
+          "planning": 6.67,
+          "design": 18.33,
+          "code": 38.33,
+          "compile": 0.0,
+          "test": 26.67,
+          "postmortem": 10.0
+        },
+        "RES_DEFECT_FIX_EFFORT_PCT": 3.33,
+        "QUAL_DEFECTS_REMOVED_BEFORE_TEST_PCT": 0.0,
+        "QUAL_DEFECT_DENSITY": 10.64,
+        "QUAL_BUG_RESOLUTION_TIME": null,
+        "PLAN_COMMITMENT_COMPLIANCE": 100.0,
+        "PLAN_UNIT_CYCLE_TIME_BY_ISSUE": {
+          "#16": 0.229,
+          "#17": 0.275,
+          "#18": 0.311,
+          "#19": 0.057
+        },
+        "SIZE_GROWTH": {
+          "loc": 81.98,
+          "classes": 25.0,
+          "methods": 107.69
+        }
+      }
+    }
+  }
+}
