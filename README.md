@@ -22,7 +22,14 @@ src/         Código fuente y pruebas (a partir del incremento 1)
 
 ## Compilación y ejecución
 
-Se añadirán con la release v1.0.
+Requiere JDK 21 o superior y Maven.
+
+```
+mvn package
+java -jar target/ahorcado-psm-1.1.jar
+```
+
+Al arrancar se elige el modo: 1 (un jugador) o 2 (dos jugadores al mejor de cinco). Las pruebas se ejecutan con `mvn test`.
 
 ## Entregas
 
