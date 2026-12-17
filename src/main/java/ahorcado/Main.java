@@ -20,6 +20,10 @@ public class Main {
                 System.out.println("Error: introduce solo una letra.");
                 continue;
             }
+            if (partida.yaProbada(entrada.charAt(0))) {
+                System.out.println("Ya has probado esa letra.");
+                continue;
+            }
 
             if (partida.probarLetra(entrada.charAt(0))) {
                 System.out.println("¡Bien! La letra está en la palabra.");

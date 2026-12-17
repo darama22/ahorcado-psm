@@ -5,6 +5,7 @@ import java.util.*;
 public class Partida {
     private final String palabra;
     private final Set<Character> acertadas = new HashSet<>();
+    private final Set<Character> probadas = new HashSet<>();
 
     private int fallos = 0;
 
@@ -23,12 +24,17 @@ public class Partida {
     }
 
     public boolean probarLetra(char letra) {
+        probadas.add(letra);
         if (palabra.indexOf(letra) >= 0) {
             acertadas.add(letra);
             return true;
         }
         fallos++;
         return false;
+    }
+
+    public boolean yaProbada(char letra) {
+        return probadas.contains(letra);
     }
 
     public int getFallos() {
